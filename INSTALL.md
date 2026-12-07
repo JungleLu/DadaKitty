@@ -15,6 +15,13 @@
 5. 口令与提示完全一致后，“安装”按钮才会启用
 6. 完成安装并启动 DadaKitty
 
+## macOS 安装
+
+1. 下载 `DadaKitty_5.1.9_universal.dmg`
+2. 打开 DMG，将 DadaKitty 拖入“应用程序”
+3. 当前版本未公证；首次打开如被 Gatekeeper 拦截，请右键 DadaKitty 选择“打开”
+4. macOS 版没有安装向导和口令页，直接启动即可
+
 ## 卸载
 
 在 Windows 设置 → 应用 → 已安装的应用中找到 DadaKitty 并卸载。  

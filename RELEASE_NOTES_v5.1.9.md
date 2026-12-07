@@ -4,7 +4,8 @@
 
 ## 下载
 
-- `DadaKitty_5.1.9_x64-setup.exe`：推荐安装包，包含安装向导、关注作者口令页和粘贴校验
+- `DadaKitty_5.1.9_x64-setup.exe`：Windows 推荐安装包，包含安装向导、关注作者口令页和粘贴校验
+- `DadaKitty_5.1.9_universal.dmg`：macOS 通用安装包（Intel / Apple Silicon）
 
 ## 本版内容
 
@@ -14,10 +15,11 @@
 - 二维码保持原始比例显示
 - 隐藏并停用更新检查
 - 修复卸载完成后继续进入安装流程的问题
+- 新增 macOS universal DMG
 
 ## 系统要求
 
-Windows 10 / 11 x64。macOS 版本暂未提供。
+Windows 10 / 11 x64；macOS 10.15 及以上。
 
 ## 校验
 

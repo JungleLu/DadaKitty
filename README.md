@@ -8,7 +8,8 @@ DadaKitty 是一个 Windows 桌面猫咪伴侣：猫咪会待在桌面上，陪�
 
 | 文件 | 说明 |
 | --- | --- |
-| `DadaKitty_5.1.9_x64-setup.exe` | 推荐安装包，包含安装向导和关注作者步骤 |
+| `DadaKitty_5.1.9_x64-setup.exe` | Windows 推荐安装包，包含安装向导和关注作者步骤 |
+| `DadaKitty_5.1.9_universal.dmg` | macOS universal 安装包（Intel / Apple Silicon） |
 
 ## 安装
 
@@ -19,6 +20,8 @@ DadaKitty 是一个 Windows 桌面猫咪伴侣：猫咪会待在桌面上，陪�
    - 将口令粘贴到输入框
    - 内容与口令完全一致后，“安装”按钮才会启用
 4. 安装完成后从桌面快捷方式或开始菜单启动 DadaKitty
+
+macOS：打开 DMG，将 DadaKitty 拖入“应用程序”。当前版本未公证，首次打开如被拦截，请右键选择“打开”。
 
 详细说明见 [INSTALL.md](INSTALL.md)。
 
@@ -34,7 +37,7 @@ DadaKitty 是一个 Windows 桌面猫咪伴侣：猫咪会待在桌面上，陪�
 ## 系统要求
 
 - Windows 10 / 11 x64
-- macOS 版本暂未提供
+- macOS 10.15 及以上（Intel / Apple Silicon）
 
 ## 隐私
 
