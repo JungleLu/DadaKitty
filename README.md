@@ -8,7 +8,7 @@ DadaKitty 是一个 Windows 桌面猫咪伴侣：猫咪会待在桌面上，陪�
 
 | 文件 | 说明 |
 | --- | --- |
-| `DadaKitty_5.1.9_x64-setup.exe` | Windows 推荐安装包，包含安装向导和关注作者步骤 |
+| `DadaKitty_5.1.9_x64-setup.exe` | Windows 推荐安装包 |
 | `DadaKitty_5.1.9_universal.dmg` | macOS universal 安装包（Intel / Apple Silicon） |
 
 ## 安装
