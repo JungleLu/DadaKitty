@@ -1,2 +1,1 @@
 1ec6d80e5b30dafed60c7f36a2708c354bca0bc9302dc5a28b5344d360bdbfcf *DadaKitty_5.1.9_x64-setup.exe
-01a440fbe47f52aebf4830b66c9e3c85b6ac83406d78500aadeb0614cab54c9f *DadaKitty_5.1.9_x64_zh-CN.msi
